@@ -3,3 +3,4 @@ Welcome to the kuaidi wiki!
 1.获取快递公司列表 
 2.在线下单发快递 
 3.撤销订单 
+4.在线查询
